@@ -1,5 +1,5 @@
-## i am jagcore
-# well, technically i'm jagcore03
+# i am jagcore
+## well, technically i'm jagcore03
 look, the accounts are both me. you're on my REAL account (since i lost that other one a while ago).
 (like, YEARS ago.)
 (this is middle school era.)
